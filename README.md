@@ -87,7 +87,7 @@ ALT_HARDWARE_LAYOUT=true
 )
 ```
 
-The `""` block is used when the variable is unset, and the `"true"` block only when it is exactly `true`. Any other value (such as `1` or `yes`) matches neither block, so the config has no `defsrc` and kanata will fail to start.
+Each block is used only when the variable matches its value exactly. The `""` block also matches when the variable is unset. Values can be any string, and you can have as many blocks for one variable as you need, for example `""`, `"true"` and `"1"` side by side, one per kind of machine. If the variable is set to a value that no block matches, none of the blocks are used, so the config has no `defsrc` and kanata will fail to start.
 
 Layers map keys by position against `defsrc`. Reordering keys, as in this example, keeps the same number of keys, so your layers can stay outside the `environment` blocks and be shared by both machines. If one machine's `defsrc` has a different set of keys (for example, an extra key), its layers need a matching number of entries, so each block must define its own layers along with its own `defsrc`.
 
