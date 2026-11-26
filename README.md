@@ -30,7 +30,7 @@ yay -Bi .
 
 `yay -Bi .` builds the local PKGBUILD and pulls in `kanata-bin` from the AUR automatically.
 
-If you'd rather use plain `makepkg`, install `kanata-bin` first. `makepkg -s` only resolves dependencies from the official repos, not the AUR:
+If you'd rather use `makepkg`, install `kanata-bin` first. `makepkg -s` only resolves dependencies from the official repos, not the AUR:
 
 ```sh
 yay -S kanata-bin   # or build it manually
