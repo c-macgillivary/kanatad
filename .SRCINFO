@@ -1,11 +1,12 @@
 pkgbase = kanatad
+	pkgdesc = A systemd daemon to run the kanata keyboard remapper on the system at boot
 	pkgver = 1.2
-	pkgrel = 1
+	pkgrel = 2
+	url = https://github.com/c-macgillivary/kanatad
 	arch = any
 	depends = kanata-bin
-	depends = bash
 	depends = systemd
 	source = kanatad@.service
-	sha256sums = SKIP
+	sha256sums = 59ef805b1705dec86c8f875cd24fd3262f6df61ed662510225fb13801183731f
 
 pkgname = kanatad
